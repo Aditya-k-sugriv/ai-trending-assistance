@@ -259,8 +259,20 @@ def get_signal(df):
 # 9. REFRESH DATA
 # ---------------------------------
 
+# 9. AUTO REFRESH DATA
+
+refresh_seconds = 60
+
+st_autorefresh(
+    interval=refresh_seconds * 1000,
+    key="market_refresh"
+)
+
 if st.button("🔄 Refresh Market Data"):
     get_market_data.clear()
+    st.rerun()
+
+st.caption("Auto refresh: Every 60 seconds")
 
 st.divider()
 
