@@ -29,7 +29,7 @@ def get_market_data():
     url = "https://trade.mudrex.com/fapi/v1/price/kline"
 
     end_time = int(time.time())
-    start_time = end_time - 86400
+    start_time = end_time - (7 * 86400)
 
     params = {
         "assets": "BTC/USDT,ETH/USDT,SOL/USDT",
