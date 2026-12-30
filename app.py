@@ -1,4 +1,4 @@
-
+from streamlit_autorefresh import st_autorefresh
 import time
 import requests
 import pandas as pd
